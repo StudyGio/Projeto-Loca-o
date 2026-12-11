@@ -1,0 +1,17 @@
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\bin\Debug\net10.0-windows\ProjetoLocação.exe
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\bin\Debug\net10.0-windows\ProjetoLocação.deps.json
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\bin\Debug\net10.0-windows\ProjetoLocação.runtimeconfig.json
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\bin\Debug\net10.0-windows\ProjetoLocação.dll
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\bin\Debug\net10.0-windows\ProjetoLocação.pdb
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.Form1.resources
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.csproj.GenerateResource.cache
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.AssemblyInfoInputs.cache
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.AssemblyInfo.cs
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.csproj.CoreCompileInputs.cache
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.dll
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\refint\ProjetoLocação.dll
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.pdb
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoLocação.genruntimeconfig.cache
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ref\ProjetoLocação.dll
+C:\Users\Giova\OneDrive\Área de Trabalho\Aleatórios e estudos\Faculdade\ProjetoLocação\obj\Debug\net10.0-windows\ProjetoL.0A4E82D8.Up2Date
