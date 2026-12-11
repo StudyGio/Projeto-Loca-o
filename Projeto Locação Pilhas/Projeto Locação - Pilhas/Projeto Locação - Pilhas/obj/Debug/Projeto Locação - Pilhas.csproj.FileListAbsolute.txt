@@ -1,0 +1,7 @@
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Locação Pilhas\Projeto Locação - Pilhas\Projeto Locação - Pilhas\obj\Debug\Projeto Locação - Pilhas.csproj.AssemblyReference.cache
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Locação Pilhas\Projeto Locação - Pilhas\Projeto Locação - Pilhas\obj\Debug\Projeto Locação - Pilhas.csproj.CoreCompileInputs.cache
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Locação Pilhas\Projeto Locação - Pilhas\Projeto Locação - Pilhas\bin\Debug\Projeto Locação - Pilhas.exe.config
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Locação Pilhas\Projeto Locação - Pilhas\Projeto Locação - Pilhas\bin\Debug\Projeto Locação - Pilhas.exe
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Locação Pilhas\Projeto Locação - Pilhas\Projeto Locação - Pilhas\bin\Debug\Projeto Locação - Pilhas.pdb
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Locação Pilhas\Projeto Locação - Pilhas\Projeto Locação - Pilhas\obj\Debug\Projeto Locação - Pilhas.exe
+C:\Users\Gustavo\Desktop\C++\EDD2\Projeto Locação Pilhas\Projeto Locação - Pilhas\Projeto Locação - Pilhas\obj\Debug\Projeto Locação - Pilhas.pdb
